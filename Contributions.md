@@ -1,2 +1,2 @@
-Contributions
-=============
+Thanks to our contributors!
+===========================
