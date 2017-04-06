@@ -19,8 +19,11 @@ http://www.digikey.com/product-detail/en/stmicroelectronics/NUCLEO-F103RB/497-14
 
 ### Installing the firmware
 
-A mbed board is very easy to use. When you connect it to a usb port, it create a drive. Just drag and drop the .hex firmware in the drive and you are ready to go. The firmware is now flashed. No need of external software.
+A mbed board is very easy to use. When you connect it to a usb port, it create a drive. Just drag and drop the .bin firmware in the drive and you are ready to go. The firmware is now flashed. No need of external software.
 
+### Troubleshooting Note
+
+If you encounter problems when installing the RC-RobotControl firmware, you may have to update the board's programmer firmware first. Yeah, that is the firmware that make the board available as a USB drive to the host computer. You know the firmware that controls how the microcontroller's firmware get updated? Do you get it? Anyway go to [ST Downloads](http://www.st.com/en/development-tools/st-link-v2.html) and get the download item titled **ST-LINK, ST-LINK/V#, ST-LINK/V#-# firmware upgrade** (currently it is *STSW-LINK007*). Make sure the nucleo board is connected then run the installer software.
 
 ## Running the tests
 
