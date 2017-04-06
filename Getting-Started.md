@@ -1,4 +1,4 @@
-#You will need
+# You will need
 
 First, you will need a [nucleo-f103rb](http://www.st.com/en/evaluation-tools/nucleo-f103rb.html) board from ST.
 I used a specific library for this MCU for writing in the flash memory so, this is the only model of board that will work. It could be more generic with an external flash memory (maybe in a future version), but this code use internal memory. You can buy it for $10.99 on [Digikey](
