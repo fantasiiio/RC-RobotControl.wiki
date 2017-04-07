@@ -1,11 +1,7 @@
 Welcome to the RC-RobotControl wiki!
 ====================================
 
-Robot control is a firmware developed on mbed platform to control robot remotely (Radio control or Serial/Bluetooth), with inverse kinematics for arm and Tank-mix.
-
-### Break down into end to end tests
-
-Explain what these tests test and why
+Robot control is a firmware developed on the mbed platform to control robot remotely (Radio control or Serial/Bluetooth), with inverse kinematics for arm and Tank-mix.
 
 ```
 Give an example
