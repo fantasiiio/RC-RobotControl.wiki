@@ -18,7 +18,7 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 
 ## Acknowledgments
 
-Thanks!
+Many thanks to our not so many [contributors](https://github.com/fantasiiio/RC-RobotControl/wiki/4.-Contributions) (mostly ourself)
 
 
 
